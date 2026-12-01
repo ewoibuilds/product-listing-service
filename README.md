@@ -10,12 +10,14 @@ Ewoi Builds turns the stock you already post on WhatsApp (captions, prices and p
 
 ## Two ways to work
 
-| | Standard | AI-assisted |
+| | In your dashboard | Done for you |
 |---|---|---|
-| How | Trained staff prepare each listing with our product sheet and checklist | An AI assistant reads labels, drafts listings and checks photos; a person approves every batch |
-| Best for | Small catalogues and tight budgets | Weekly stock, big catalogues, same-day listings |
-| AI subscription | Not needed | Paid by you directly |
+| Who | Your own staff, in your website's admin, any time | Our team prepares each batch; you publish it |
+| Suits | Teams who want to list stock themselves, no technical skills needed | Shops that want it handled, including big or weekly batches |
+| AI account | An AI provider account in your name, billed per use under a spending limit you set (a normal chat subscription does not cover website use) | Not needed on your side |
 | Pricing | Custom quote | Custom quote |
+
+Many shops use both. We explain what each option costs to run, and you choose.
 
 ## What you get
 
