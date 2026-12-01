@@ -12,7 +12,7 @@ Ewoi Builds turns the stock you already post on WhatsApp (captions, prices and p
 
 | | In your dashboard | Done for you |
 |---|---|---|
-| Who | Your own staff, in your website's admin, any time | Our team prepares each batch and publishes it after you approve |
+| Who | Your own staff, in your website's admin, any time | Our team prepares and publishes each batch |
 | Suits | Teams who want to list stock themselves, no technical skills needed | Shops that want it handled, including big or weekly batches |
 | AI account | An AI provider account in your name, billed per use under a spending limit you set (a normal chat subscription does not cover website use) | Not needed on your side |
 | Pricing | Custom quote | Custom quote |
@@ -26,7 +26,7 @@ Many shops use both. We explain what each option costs to run, and you choose.
 - **Clean photos:** no other business's name in your product pictures.
 - **Found on Google:** names and descriptions written the way buyers search.
 - **One listing per item:** price drops and new photos update the existing page.
-- **Your data stays yours:** we never ask for your passwords, publish only what you approve, and any access key we use can be removed by you at any time.
+- **Your data stays yours:** we never ask for your passwords, and your customer and supplier details are never shared.
 
 ## Download the overviews
 
