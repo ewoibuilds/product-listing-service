@@ -78,6 +78,7 @@ p { margin: 0 0 14px; max-width: 68ch; }
   text-decoration: none; border: 2px solid var(--charcoal); }
 .btn-primary { background: var(--lime); color: var(--charcoal); }
 .btn-quiet { background: transparent; color: var(--cream); border-color: var(--cream); }
+button.btn { cursor: pointer; }
 
 header.hero { background: var(--charcoal); color: var(--cream); position: relative; overflow: hidden; }
 header.hero .wrap { position: relative; z-index: 1; padding-top: 28px; padding-bottom: 56px; }
@@ -132,9 +133,9 @@ footer img { height: 24px; }
     <h1>From WhatsApp post to website listing</h1>
     <p>You already post stock on WhatsApp every day. We turn those posts into accurate, well-written product pages on your own website, checked and ready to publish, without you typing anything twice.</p>
     <div class="actions">
-      <a class="btn btn-primary" href="#contact">Get a custom quote</a>
-      <a class="btn btn-quiet" href="pdf/Ewoi-Builds-Product-Listing-Service-for-Shop-Owners.pdf">Download the overview (PDF)</a>
-    </div>
+      <button type="button" class="btn btn-primary js-wa">Chat on WhatsApp</button>
+      <a class="btn btn-quiet" href="#contact">Get a custom quote</a>
+          </div>
   </div>
 </header>
 
@@ -225,7 +226,8 @@ footer img { height: 24px; }
     <h2 id="talk">Need help with your product listings?</h2>
     <p>Pricing is custom. Send us a message with your website link and roughly how many products you add each week, and we reply with the option that fits and a quote for your requirements.</p>
     <div class="channels">
-      <a class="btn btn-primary" href="https://www.instagram.com/ewoibuilds/" rel="me noopener">Message us on Instagram</a>
+      <button type="button" class="btn btn-primary js-wa">Chat on WhatsApp</button>
+      <a class="btn" href="https://www.instagram.com/ewoibuilds/" rel="me noopener">Instagram</a>
       <a class="btn" href="https://www.facebook.com/profile.php?id=61596671420317" rel="me noopener">Facebook</a>
       <a class="btn" href="https://www.tiktok.com/@ewoibuilds" rel="me noopener">TikTok</a>
       <a class="btn" href="https://www.youtube.com/@ewoibuilds" rel="me noopener">YouTube</a>
@@ -241,5 +243,18 @@ footer img { height: 24px; }
     <span>Copyright 2026 Ewoi Builds. All rights reserved.</span>
   </div>
 </footer>
+<script>
+// The number is never in the page as text; it is put together only when a person clicks.
+(function () {
+  var k = "NzQzMDAxODQ3NDUy";
+  var m = "Hello Ewoi Builds, I would like a quote for product listings. My website: ";
+  document.querySelectorAll(".js-wa").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var n = atob(k).split("").reverse().join("");
+      window.open("https://wa.me/" + n + "?text=" + encodeURIComponent(m), "_blank", "noopener");
+    });
+  });
+})();
+</script>
 </body>
 </html>

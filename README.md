@@ -37,6 +37,7 @@ Many shops use both. We explain what each option costs to run, and you choose.
 
 Need help with your product listings, bulk product upload or a product import for your shop website? Pricing is custom, based on your requirements. Send a message with your website link and roughly how many products you add each week, and we reply with a quote:
 
+- WhatsApp: use the **Chat on WhatsApp** button on the [website](https://ewoibuilds.github.io/product-listing-service/#contact)
 - Instagram: [@ewoibuilds](https://www.instagram.com/ewoibuilds/)
 - Facebook: [Ewoi Builds](https://www.facebook.com/profile.php?id=61596671420317)
 - TikTok: [@ewoibuilds](https://www.tiktok.com/@ewoibuilds)
