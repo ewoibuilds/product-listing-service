@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chat on WhatsApp | Ewoi Builds</title>
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+@font-face { font-family: "Space Grotesk"; font-weight: 700; font-display: swap; src: url("assets/sg700.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 500; font-display: swap; src: url("assets/inter500.woff2") format("woff2"); }
+:root { --charcoal: #0B0F19; --lime: #C6FF00; --cream: #F8FAF4; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: var(--charcoal); color: var(--cream);
+  font: 500 17px/1.6 "Inter", system-ui, sans-serif; padding: 24px 16px; }
+main { max-width: 440px; width: 100%; }
+img { height: 32px; display: block; margin-bottom: 40px; }
+h1 { font: 700 30px/1.15 "Space Grotesk", sans-serif; margin: 0 0 12px; }
+p { margin: 0 0 24px; color: #DDE3EA; }
+button { width: 100%; min-height: 56px; background: var(--lime); color: var(--charcoal); border: 2px solid var(--charcoal); outline: 2px solid var(--lime);
+  font: 700 18px/1 "Space Grotesk", sans-serif; cursor: pointer; }
+button:focus-visible { outline: 3px solid var(--cream); outline-offset: 3px; }
+a { color: var(--cream); font-size: 15px; display: inline-block; margin-top: 20px; }
+</style>
+</head>
+<body>
+<main>
+  <img src="assets/horizontal-dark.svg" alt="Ewoi Builds" width="154" height="32">
+  <h1>Chat with us on WhatsApp</h1>
+  <p>Tap below to open WhatsApp with a message ready. Add your website link and roughly how many products you add each week, and we reply with a quote.</p>
+  <button type="button" class="js-wa">Open WhatsApp chat</button>
+  <a href="./">Back to the product listing service</a>
+</main>
+<script>
+// The number is never in the page as text; it is put together only when a person taps.
+(function () {
+  var k = "NzQzMDAxODQ3NDUy";
+  var m = "Hello Ewoi Builds, I would like a quote for product listings. My website: ";
+  document.querySelectorAll(".js-wa").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var n = atob(k).split("").reverse().join("");
+      window.location.href = "https://wa.me/" + n + "?text=" + encodeURIComponent(m);
+    });
+  });
+})();
+</script>
+</body>
+</html>
