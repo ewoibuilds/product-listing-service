@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product listing service for shop websites in Kenya | Ewoi Builds</title>
+<meta name="description" content="Turn your WhatsApp stock posts into checked, well-written product listings on your own website. Standard or AI-assisted product upload for shops in Kenya, with a custom quote for your requirements.">
+<link rel="canonical" href="https://ewoibuilds.github.io/product-listing-service/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ewoi Builds">
+<meta property="og:title" content="From WhatsApp post to website listing | Ewoi Builds">
+<meta property="og:description" content="Checked, well-written product listings for your shop website, without typing anything twice. Standard or AI-assisted.">
+<meta property="og:url" content="https://ewoibuilds.github.io/product-listing-service/">
+<meta property="og:image" content="https://ewoibuilds.github.io/product-listing-service/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/sg700.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://ewoibuilds.github.io/product-listing-service/#org",
+      "name": "Ewoi Builds",
+      "url": "https://github.com/ewoibuilds",
+      "logo": "https://ewoibuilds.github.io/product-listing-service/assets/og.png",
+      "sameAs": [
+        "https://github.com/ewoibuilds",
+        "https://www.youtube.com/@ewoibuilds",
+        "https://www.tiktok.com/@ewoibuilds",
+        "https://www.instagram.com/ewoibuilds/",
+        "https://www.facebook.com/profile.php?id=61596671420317"
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Product listing service for shop websites",
+      "serviceType": "E-commerce product upload and listing",
+      "provider": { "@id": "https://ewoibuilds.github.io/product-listing-service/#org" },
+      "areaServed": { "@type": "Country", "name": "Kenya" },
+      "description": "Turn WhatsApp stock posts, prices and photos into checked, well-written product listings on a shop's own website. Standard or AI-assisted."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Do you need my website password?", "acceptedAnswer": { "@type": "Answer", "text": "No. We prepare the listings and you publish them. Your passwords and admin access stay with you." } },
+        { "@type": "Question", "name": "Which websites does it work with?", "acceptedAnswer": { "@type": "Answer", "text": "Shopify, WooCommerce, custom-built shops and any site that accepts a product upload file or admin entry." } },
+        { "@type": "Question", "name": "How much does it cost?", "acceptedAnswer": { "@type": "Answer", "text": "Every shop is different, so we quote for your requirements: how many products you add, how much photo work they need and how your website is built. Message us for a custom quote." } },
+        { "@type": "Question", "name": "Why does the AI-assisted option cost more?", "acceptedAnswer": { "@type": "Answer", "text": "It runs on an AI subscription that you pay for separately. In return, listings are ready much faster." } }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+@font-face { font-family: "Space Grotesk"; font-weight: 700; font-display: swap; src: url("assets/sg700.woff2") format("woff2"); }
+@font-face { font-family: "Space Grotesk"; font-weight: 500; font-display: swap; src: url("assets/sg500.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 500; font-display: swap; src: url("assets/inter500.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 700; font-display: swap; src: url("assets/inter700.woff2") format("woff2"); }
+:root { --charcoal: #0B0F19; --lime: #C6FF00; --cream: #F8FAF4; --slate: #64748B; --graphite: #1F2937; --line: #CBD2DC; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--cream); color: var(--charcoal); font: 500 17px/1.6 "Inter", system-ui, sans-serif; }
+a { color: inherit; }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--lime); outline-offset: 2px; box-shadow: 0 0 0 5px var(--charcoal); }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+h1, h2, h3 { font-family: "Space Grotesk", sans-serif; font-weight: 700; line-height: 1.15; margin: 0 0 12px; letter-spacing: -.01em; }
+h2 { font-size: clamp(24px, 4vw, 32px); }
+h3 { font-size: 19px; }
+p { margin: 0 0 14px; max-width: 68ch; }
+.kicker { display: inline-block; font: 700 12px/1 "Space Grotesk", sans-serif; letter-spacing: .14em; text-transform: uppercase;
+  background: var(--lime); color: var(--charcoal); border: 2px solid var(--charcoal); padding: 6px 10px; }
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; font: 700 16px/1 "Space Grotesk", sans-serif;
+  text-decoration: none; border: 2px solid var(--charcoal); }
+.btn-primary { background: var(--lime); color: var(--charcoal); }
+.btn-quiet { background: transparent; color: var(--cream); border-color: var(--cream); }
+
+header.hero { background: var(--charcoal); color: var(--cream); position: relative; overflow: hidden; }
+header.hero .wrap { position: relative; z-index: 1; padding-top: 28px; padding-bottom: 56px; }
+.logo { height: 32px; display: block; margin-bottom: 56px; }
+.hero h1 { font-size: clamp(32px, 6vw, 56px); max-width: 15ch; margin: 18px 0 16px; }
+.hero p { font-size: 19px; color: #DDE3EA; max-width: 52ch; }
+.hero .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.slash { display: none; }
+@media (min-width: 1000px) {
+  .slash { display: block; position: absolute; top: 0; bottom: 0; right: 6%; width: 64px; background: var(--lime); transform: skewX(-11deg); }
+}
+
+section { padding: 56px 0; border-bottom: 2px solid var(--charcoal); }
+.grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
+@media (min-width: 700px) { .g2 { grid-template-columns: 1fr 1fr; } .g4 { grid-template-columns: repeat(4, 1fr); } }
+.card { background: #fff; border: 2px solid var(--charcoal); padding: 20px; }
+.card .num { display: inline-block; font: 700 14px/1 "Space Grotesk", sans-serif; background: var(--lime); border: 2px solid var(--charcoal); padding: 5px 8px; margin-bottom: 12px; }
+.card p { margin: 0; font-size: 16px; }
+.option h3 { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+.option .from { font: 700 15px/1 "Space Grotesk", sans-serif; background: var(--charcoal); color: var(--cream); padding: 6px 9px; }
+.option ul { margin: 12px 0 0; padding-left: 20px; }
+.option li { margin-bottom: 6px; }
+.option.ai { border-left: 10px solid var(--lime); }
+.table-wrap { overflow-x: auto; border: 2px solid var(--charcoal); background: #fff; }
+table { width: 100%; border-collapse: collapse; min-width: 520px; font-size: 16px; }
+th { background: var(--charcoal); color: var(--cream); text-align: left; font: 700 13px/1.2 "Space Grotesk", sans-serif; letter-spacing: .05em; text-transform: uppercase; padding: 12px 14px; }
+td { padding: 12px 14px; border-top: 1px solid var(--line); vertical-align: top; }
+td:first-child { font-weight: 700; }
+.note { font-size: 15px; color: var(--graphite); margin-top: 12px; }
+.pdfs a { display: flex; justify-content: space-between; align-items: center; gap: 12px; text-decoration: none; }
+.pdfs .tag { font: 700 13px/1 "Space Grotesk", sans-serif; background: var(--lime); border: 2px solid var(--charcoal); padding: 6px 9px; white-space: nowrap; }
+details { background: #fff; border: 2px solid var(--charcoal); padding: 16px 20px; margin-bottom: 12px; }
+summary { cursor: pointer; font: 700 18px/1.3 "Space Grotesk", sans-serif; min-height: 28px; }
+details p { margin: 12px 0 0; }
+.contact { background: var(--charcoal); color: var(--cream); border-bottom: 0; }
+.contact p { color: #DDE3EA; }
+.channels { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.channels .btn { color: var(--cream); border-color: var(--cream); }
+.channels .btn-primary { color: var(--charcoal); border-color: var(--charcoal); }
+footer { background: var(--charcoal); color: #C9CFD8; font-size: 14px; border-top: 1px solid var(--graphite); }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; padding-top: 24px; padding-bottom: 24px; }
+footer img { height: 24px; }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="slash" aria-hidden="true"></div>
+  <div class="wrap">
+    <img class="logo" src="assets/horizontal-dark.svg" alt="Ewoi Builds" width="154" height="32">
+    <span class="kicker">Product listing service</span>
+    <h1>From WhatsApp post to website listing</h1>
+    <p>You already post stock on WhatsApp every day. We turn those posts into accurate, well-written product pages on your own website, checked and ready to publish, without you typing anything twice.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#contact">Get a custom quote</a>
+      <a class="btn btn-quiet" href="pdf/Ewoi-Builds-Product-Listing-Service-for-Shop-Owners.pdf">Download the overview (PDF)</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section aria-labelledby="how">
+  <div class="wrap">
+    <h2 id="how">How it works</h2>
+    <div class="grid g4">
+      <div class="card"><span class="num">01</span><h3>You send</h3><p>Your WhatsApp captions, prices and product photos, the way you already post them.</p></div>
+      <div class="card"><span class="num">02</span><h3>We prepare</h3><p>Name, description, key features, a full spec table, the right category and a description for every photo.</p></div>
+      <div class="card"><span class="num">03</span><h3>We check</h3><p>Specs read from the product labels, caption errors fixed, other shops' marks removed from photos, no duplicate listings.</p></div>
+      <div class="card"><span class="num">04</span><h3>You publish</h3><p>A ready batch and one simple step. Your passwords stay with you, and nothing goes live without you.</p></div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="options">
+  <div class="wrap">
+    <h2 id="options">Two ways to work</h2>
+    <p>Choose the speed and budget that fit your shop. Both follow the same checks, and every quote is tailored to your requirements.</p>
+    <div class="grid g2">
+      <article class="card option">
+        <h3>Standard <span class="from">Custom quote</span></h3>
+        <p>Trained staff prepare each listing with our product sheet and checklist.</p>
+        <ul>
+          <li>Best for small catalogues and tight budgets</li>
+          <li>No AI subscription needed</li>
+          <li>Per batch or monthly plans</li>
+        </ul>
+      </article>
+      <article class="card option ai">
+        <h3>AI-assisted <span class="from">Custom quote</span></h3>
+        <p>An AI assistant reads labels, drafts listings and checks photos, and a person approves every batch.</p>
+        <ul>
+          <li>Best for weekly stock, big catalogues and same-day listings</li>
+          <li>Needs an AI subscription, paid by you directly</li>
+          <li>Per batch or monthly plans</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="get">
+  <div class="wrap">
+    <h2 id="get">What you get</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Benefit</th><th>What it means for your shop</th></tr></thead>
+        <tbody>
+          <tr><td>Correct specs</td><td>Model numbers, memory, speeds and screen sizes checked against the product itself.</td></tr>
+          <tr><td>No false promises</td><td>"New", "ex-UK" or "refurbished" only when you said so, and old prices only when you really charged them.</td></tr>
+          <tr><td>Clean photos</td><td>Your stock looks like your shop, with no other business's name in the picture.</td></tr>
+          <tr><td>Found on Google</td><td>Names and descriptions written the way buyers actually search.</td></tr>
+          <tr><td>One listing per item</td><td>Price drops and new photos update the existing page instead of creating a copy.</td></tr>
+          <tr><td>Works with your site</td><td>Shopify, WooCommerce, custom-built shops, or any site that takes an upload file.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Also for developers: a training kit to run this method for your own clients, in a Standard or AI edition.</p>
+  </div>
+</section>
+
+<section aria-labelledby="overviews" class="pdfs">
+  <div class="wrap">
+    <h2 id="overviews">Download the overviews</h2>
+    <div class="grid g2">
+      <a class="card" href="pdf/Ewoi-Builds-Product-Listing-Service-for-Shop-Owners.pdf"><span><h3>For shop owners</h3><p>How it works, both options and how to get a quote.</p></span><span class="tag">PDF</span></a>
+      <a class="card" href="pdf/Ewoi-Builds-Product-Listing-Kit-for-Developers.pdf"><span><h3>For developers</h3><p>The kit, training sessions and both editions.</p></span><span class="tag">PDF</span></a>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="faq">
+  <div class="wrap">
+    <h2 id="faq">Questions</h2>
+    <details><summary>Do you need my website password?</summary><p>No. We prepare the listings and you publish them. Your passwords and admin access stay with you.</p></details>
+    <details><summary>Which websites does it work with?</summary><p>Shopify, WooCommerce, custom-built shops and any site that accepts a product upload file or admin entry.</p></details>
+    <details><summary>How much does it cost?</summary><p>Every shop is different, so we quote for your requirements: how many products you add, how much photo work they need and how your website is built. Message us for a custom quote.</p></details>
+    <details><summary>Why does the AI-assisted option cost more?</summary><p>It runs on an AI subscription that you pay for separately. In return, listings are ready much faster.</p></details>
+    <details><summary>Can my own staff learn to do this?</summary><p>Yes. Staff training is available for both options, so your team can run it in-house.</p></details>
+  </div>
+</section>
+
+<section id="contact" class="contact" aria-labelledby="talk">
+  <div class="wrap">
+    <h2 id="talk">Need help with your product listings?</h2>
+    <p>Pricing is custom. Send us a message with your website link and roughly how many products you add each week, and we reply with the option that fits and a quote for your requirements.</p>
+    <div class="channels">
+      <a class="btn btn-primary" href="https://www.instagram.com/ewoibuilds/" rel="me noopener">Message us on Instagram</a>
+      <a class="btn" href="https://www.facebook.com/profile.php?id=61596671420317" rel="me noopener">Facebook</a>
+      <a class="btn" href="https://www.tiktok.com/@ewoibuilds" rel="me noopener">TikTok</a>
+      <a class="btn" href="https://www.youtube.com/@ewoibuilds" rel="me noopener">YouTube</a>
+      <a class="btn" href="https://github.com/ewoibuilds" rel="me noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/horizontal-dark.svg" alt="Ewoi Builds" width="115" height="24">
+    <span>Copyright 2026 Ewoi Builds. All rights reserved.</span>
+  </div>
+</footer>
+</body>
+</html>

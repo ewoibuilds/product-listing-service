@@ -1,0 +1,45 @@
+<p align="center"><img src="assets/og.png" alt="Ewoi Builds: from WhatsApp post to website listing" width="100%"></p>
+
+# Product listing service for shop websites
+
+**From WhatsApp post to website listing: checked, well-written and ready to publish.**
+
+Ewoi Builds turns the stock you already post on WhatsApp (captions, prices and product photos) into accurate product listings on your own shop website, for shops in Kenya and beyond. Works with Shopify, WooCommerce, custom-built shops and any site that accepts a product upload file.
+
+**Website:** [ewoibuilds.github.io/product-listing-service](https://ewoibuilds.github.io/product-listing-service/)
+
+## Two ways to work
+
+| | Standard | AI-assisted |
+|---|---|---|
+| How | Trained staff prepare each listing with our product sheet and checklist | An AI assistant reads labels, drafts listings and checks photos; a person approves every batch |
+| Best for | Small catalogues and tight budgets | Weekly stock, big catalogues, same-day listings |
+| AI subscription | Not needed | Paid by you directly |
+| Pricing | Custom quote | Custom quote |
+
+## What you get
+
+- **Correct specs:** model numbers, memory, speeds and screen sizes checked against the product itself.
+- **No false promises:** "new", "ex-UK" or "refurbished" only when you said so.
+- **Clean photos:** no other business's name in your product pictures.
+- **Found on Google:** names and descriptions written the way buyers search.
+- **One listing per item:** price drops and new photos update the existing page.
+- **Your data stays yours:** we never ask for your website password, and you decide what goes live.
+
+## Download the overviews
+
+- [For shop owners (PDF)](pdf/Ewoi-Builds-Product-Listing-Service-for-Shop-Owners.pdf): how it works, both options and how to get a quote.
+- [For developers (PDF)](pdf/Ewoi-Builds-Product-Listing-Kit-for-Developers.pdf): a training kit to run this method for your own clients.
+
+## Talk to us
+
+Need help with your product listings, bulk product upload or a product import for your shop website? Pricing is custom, based on your requirements. Send a message with your website link and roughly how many products you add each week, and we reply with a quote:
+
+- Instagram: [@ewoibuilds](https://www.instagram.com/ewoibuilds/)
+- Facebook: [Ewoi Builds](https://www.facebook.com/profile.php?id=61596671420317)
+- TikTok: [@ewoibuilds](https://www.tiktok.com/@ewoibuilds)
+- YouTube: [@ewoibuilds](https://www.youtube.com/@ewoibuilds)
+
+---
+
+Copyright 2026 Ewoi Builds. All rights reserved. The content, PDFs and branding in this repository may not be copied or reused without permission.

@@ -1,0 +1,4 @@
+.blocked-terms
+_private/
+.env
+.env.*
